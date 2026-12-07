@@ -181,8 +181,13 @@ sources:
   - group: Numbers and successes
     items:
     - case: 50% and 80% time horizons
-      date: 8 Sep 2026
+      date: Sep to Nov 2026
       sources:
+      - title: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure
+        publisher: METR
+        date: 20 Nov 2026
+        url: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+        kind: first-party
       - title: Time horizons
         publisher: METR
         date: 8 Sep 2026
