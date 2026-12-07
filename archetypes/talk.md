@@ -20,6 +20,7 @@ abstract: |
 
 slides_pdf: ""           # e.g. /talks/<slug>/slides.pdf (file in static/talks/<slug>/)
 slides_pending: ""       # shown while slides_pdf is empty
+slides_text: ""          # optional, shown above the download button
 video_url: ""
 video_pending: ""        # shown while video_url is empty
 

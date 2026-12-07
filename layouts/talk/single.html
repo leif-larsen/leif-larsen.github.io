@@ -55,7 +55,7 @@
     <div class="public-card talk-card">
       <h2 class="talk-h2">Slides</h2>
       {{ with $p.slides_pdf }}
-        <p class="public-card-summary">The full deck as a PDF, including the sources slide.</p>
+        <p class="public-card-summary">{{ default "The full deck as a PDF." $p.slides_text }}</p>
         <a class="public-button is-primary" href="{{ . | relURL }}" target="_blank" rel="noopener">Download slides (PDF)</a>
       {{ else }}
         <p class="public-card-summary">{{ default "The slides will be posted here as a PDF." $p.slides_pending }}</p>

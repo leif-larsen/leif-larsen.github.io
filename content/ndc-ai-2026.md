@@ -20,7 +20,7 @@ abstract: |
   The talk lays out a framework for evaluating when agents are genuinely justified versus when a simpler architecture would serve better. It covers the distinction between chatbots and true agents, three diagnostic questions to answer before building, and examples of production failures.
 
 # Path under static/, e.g. /talks/ndc-ai-2026/slides.pdf. Empty shows slides_pending.
-slides_pdf: ""
+slides_pdf: "/talks/ndc-ai-2026/slides.pdf"
 slides_pending: "The slides will be posted here as a PDF on December 8."
 # Link to the recording. Empty shows video_pending.
 video_url: ""
@@ -246,3 +246,5 @@ sources:
 ---
 
 Thank you for spending part of your NDC afternoon in this room. Everything from the talk is collected here: the slides, every source behind the cases, and the recording once NDC publishes it.
+
+The decision framework from the talk is also written up on Novanet's site, in Norwegian: [Når bør du bygge AI-agenter og når bør du la være?](https://novanet.no/nar-bor-du-bygge-ai-agenter-og-nar-bor-du-la-vaere/)
